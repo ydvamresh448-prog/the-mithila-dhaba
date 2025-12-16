@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Mithila Dhaba</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#fff7ef;
+}
+header{
+    background:linear-gradient(90deg,#7b0000,#ff4500);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+header h1{font-size:40px;margin:0;}
+header p{font-size:18px;}
+
+section{
+    padding:40px 20px;
+    max-width:1100px;
+    margin:auto;
+    animation:fadeUp 1.2s;
+}
+h2{color:#7b0000;margin-bottom:15px;}
+
+.info p{font-size:18px;line-height:1.6;}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.menu div{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.gallery img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* Floating WhatsApp Button */
+.whatsapp-float{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-size:18px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.3);
+    z-index:1000;
+}
+.whatsapp-float:hover{transform:scale(1.05);}
+
+footer{
+    background:#7b0000;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(30px);}
+    to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>The Mithila Dhaba</h1>
+    <p>मिथिला का असली स्वाद | Authentic Taste of Mithila</p>
+</header>
+
+<section>
+<h2>Owner & Contact | मालिक और संपर्क</h2>
+<div class="info">
+<p><b>Owner / मालिक:</b> Kishor Yadav</p>
+<p><b>Phone / फोन:</b> 9801545700</p>
+</div>
+</section>
+
+<section>
+<h2>Location | स्थान</h2>
+<p>Mithila Region, Bihar, India</p>
+<iframe 
+src="https://www.google.com/maps?q=Mithila%20Bihar&output=embed"
+width="100%" height="300" style="border:0;border-radius:10px;"></iframe>
+</section>
+
+<section>
+<h2>Online Menu | ऑनलाइन मेनू</h2>
+<div class="menu">
+<div>
+<b>Litti Chokha</b><br>
+₹80
+</div>
+<div>
+<b>Dal Bhat</b><br>
+₹100
+</div>
+<div>
+<b>Veg Thali</b><br>
+₹120
+</div>
+<div>
+<b>Chicken Curry</b><br>
+₹180
+</div>
+<div>
+<b>Fish Curry</b><br>
+₹200
+</div>
+<div>
+<b>Rice / Roti</b><br>
+₹20
+</div>
+</div>
+</section>
+
+<section>
+<h2>Our Special Recipes | हमारी रेसिपी</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+<img src="https://images.unsplash.com/photo-1628294895950-9805252327bc">
+<img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0">
+</div>
+</section>
+
+<footer>
+<p>© 2025 The Mithila Dhaba | Designed with ❤️</p>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a class="whatsapp-float"
+href="https://wa.me/919801545700?text=Hello%20I%20want%20to%20order%20food%20from%20The%20Mithila%20Dhaba"
+target="_blank">
+📲 Order on WhatsApp
+</a>
+
+</body>
+</html>
